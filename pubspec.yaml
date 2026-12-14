@@ -1,0 +1,35 @@
+name: maleeqberry
+description: Offline Measurement & Lookbook App
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.13.0
+  path: ^1.9.1
+  sqflite: ^2.4.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  sqflite_common_ffi: ^2.4.7
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/lookbook/ankara/
+    - assets/images/lookbook/aso_ebi/
+    - assets/images/lookbook/casual/
+    - assets/images/lookbook/childrens_styles/
+    - assets/images/lookbook/dresses/
+    - assets/images/lookbook/kaftans/
+    - assets/images/lookbook/mens_styles/
+    - assets/images/lookbook/office/
+    - assets/images/lookbook/skirts_blouses/
+    - assets/images/lookbook/traditional/
+    - assets/images/lookbook/wedding/
